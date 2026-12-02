@@ -1,47 +1,22 @@
 
 # 17th October  
 
-So I started working on this project again on the night of the 17th. I'd
-actually had this idea of building a battlebot about 1.5 months ago, and I was
-pretty inspired by the Nitro BattleBot at that time. I even went out of my way
-to contact the owner of the bot, Mr. Andrew, to ask him for some advice on
-building one. Thankfully, he actually replied!
-His main advice was to focus more on the internal structure and making the
-weapon strong rather than just trying to maximise its energy. He also mentioned
-how reliability and durability are really important for a successful bot.
-Honestly, that was some pretty useful advice, and I wanted to keep it in mind
-while designing mine. At this point, I was basically revisiting an idea I'd had
-before, but this time I actually wanted to take it all the way to fabrication
-instead of just leaving it as an idea.
+So I started working on this project again on the night of the 17th. I'd actually had this idea of building a battlebot about 1.5 months ago, and I was pretty inspired by the Nitro BattleBot at that time. I even went out of my way to contact the owner of the bot, Mr. Andrew, to ask him for some advice on building one. Thankfully, he actually replied! His main advice was to focus more on the internal structure and making the weapon strong rather than just trying to maximize its energy. He also mentioned how reliability and durability are really important for a successful bot. Honestly, that was some pretty useful advice, and I wanted to implement in my design giving it more weightage. At this point, I was basically revisiting an idea I'd had before, but this time I actually wanted to take it all the way to fabrication instead of just leaving it as an idea.
 <img width="390" height="488" alt="Screenshot 2026-10-29 185259" src="https://github.com/user-attachments/assets/56eea0ab-faae-4fc0-b79c-238e6a35624b" />
-**Total time spent: 3 hours 30 minutes**
+Total time spent: 3 hours 30 minutes
 
-# 18th - 19th October 
+# 18th - 19th October  
 
-Today I started sketching out the bot in my notebook. I was actually on a family
-vacation at a hill station, but I still wanted to get some work done, so I took
-my notebook along and started roughly figuring out how I wanted the bot to look
-and how everything would fit together. The sketches were pretty rough, and I'm
+Today I started sketching out the bot in my notebook. I was actually on a family vacation at a hill station, but I still wanted to get some work done, so I took my notebook along and started roughly figuring out how I wanted the bot to look and how everything would fit together. The sketches were pretty rough, and I'm
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/31a298e5-b809-4cd4-8daa-90dbcf8ee164" />
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/ee179a92-d5fe-4589-a110-a20a730b4d7f" />
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/46d54368-3153-4c00-b01b-d381636642dd" />
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/66bfdbb8-5af2-4197-b8ad-fae892868141" />
-**Total time spent: 8 hours**
+Total time spent: 8 hours
 
 # 20th–26th October — Finally Starting the CAD 
 
-Okay, this is where I actually started building the bot instead of just thinking
-about it. I started working on the CAD model, and OH MY GOD, it was hectic.
-Getting all the components to fit together while keeping the design practical
-was a lot harder than I expected. I had to keep going back and forth between
-different parts of the design, making adjustments and figuring out how to model
-everything properly. I spent almost six full days getting the CAD to a stage
-where I was happy with it. I also used Claude to help with some of the modelling
-so I could speed things up a bit. It helped me work through certain parts of the
-process, but I still had to make sure the overall design worked for the bot I
-was trying to build. This part honestly took way longer than I thought it would.
-There's a massive difference between imagining a battlebot and actually trying
-to fit everything into a model where the components have to work together.
+Okay, this is where I actually started building the bot instead of just thinking about it. I started working on the CAD model, and OH MY GOD, it was hectic. Getting all the components to fit together while keeping the design practical was a lot harder than I expected. I had to keep going back and forth between different parts of the design, making adjustments and figuring out how to model everything properly. I spent almost six full days getting the CAD to a stage where I was happy with it. I also used Claude to help with some of the modelling (sketches and physics) so I could speed things up a bit. It helped me work through certain parts of the process, but I still had to make sure the overall design worked for the bot I was trying to build. This part honestly took way longer than I thought it would. There's a massive difference between imagining a battlebot and actually trying to fit everything into a model where the components have to work together.
 <img width="1276" height="675" alt="Screenshot 2026-11-10 222455" src="https://github.com/user-attachments/assets/2553f499-97e4-4dac-b786-f29b1bf8ddab" />
 <img width="602" height="930" alt="Screenshot 2026-11-06 230405" src="https://github.com/user-attachments/assets/c0324795-cef3-4178-a7b0-cbe73ba7b4ef" />
 <img width="750" height="865" alt="Screenshot 2026-11-06 230333" src="https://github.com/user-attachments/assets/87602df3-f990-462f-b1de-24976062c7bf" />
@@ -54,53 +29,32 @@ to fit everything into a model where the components have to work together.
 <img width="1028" height="577" alt="Screenshot 2026-10-30 093336" src="https://github.com/user-attachments/assets/ba902dad-3a58-472a-bca7-0e45a96313de" />
 <img width="958" height="730" alt="Screenshot 2026-09-10 180459" src="https://github.com/user-attachments/assets/51fbbc84-3194-4a49-800b-9b2ca88dfe3e" />
 <img width="887" height="917" alt="Screenshot 2026-09-08 225502" src="https://github.com/user-attachments/assets/79d073d0-62ee-408a-b462-3e302a10fc20" />
-**Total time spent: 40 hours**
+Total time spent: 40 hours
 
 
 # 27th October — Almost Done With the Design 
 
-By 27th, I was pretty much done with the CAD, at least to the point where I
-could start preparing the design for fabrication. Before moving forward, though,
-I still had to figure out the battery calculations and the gear systems for both
-the drive motors and the weapon motor. I didn't want to just finish the CAD and
-immediately jump into fabrication without checking these things first. There was
-still a lot to consider, especially because the bot needed to be practical to
-build and not just look good in a CAD model. So I had the forks to be put into
-a 2D stress test and after those I had to like change the design of the forks in
-order to  make them strong enough to not break on impact. I did try cutting out 
-windows but failed miserably cuz cutting the windows to save on weight made the forks weaker.
+By 27th, I was pretty much done with the CAD, at least to the point where I could start preparing the design for fabrication. Before moving forward, though, I still had to figure out the battery calculations and the gear systems for both the drive motors and the weapon motor. I didn't want to just finish the CAD and immediately jump into fabrication without checking these things first. There was still a lot to consider, especially because the bot needed to be practical build and not just look good in a CAD model. So I had the forks to be put into a 2D stress test and after those I had to like change the design of the forks in
+order to  make them strong enough to not break on impact. I did try cutting out  windows but failed miserably cuz cutting the windows to save on weight made the forks weaker.
 <img width="1932" height="2576" alt="33025" src="https://github.com/user-attachments/assets/7e8c4eee-6262-418c-a0a4-c722bea1fa2b" />
 <img width="917" height="967" alt="fork_designs_fea" src="https://github.com/user-attachments/assets/0b4c4a47-b546-448b-98b5-6328c6bc3915" />
 <img width="1260" height="1080" alt="fork_fea (1)" src="https://github.com/user-attachments/assets/ca393aba-7c2f-4274-b604-b077de9abe11" />
-**Total time spent: 5 hours**
+Total time spent: 5 hours
 
 # `28th October — Cost Cutting and Finalizing Things` 
 
-Today I pitched the bot to my dad, who's a mechanical engineer, to get his
-opinion on the design. I wanted him to look at it and suggest ways I could
-reduce the cost of fabricating the metal components. After discussing it with
-him, I went back and modified quite a few parts of the chassis. One of the main
-things I worked on was simplifying the design so that more of the components
-could be laser cut instead of requiring CNC machining. This was important
-because I didn't want the fabrication costs to get unnecessarily high just
-because I'd made the design more complicated than it needed to be. I also
-finalised the BOM (Bill of Materials) and started setting up the project
-repository on my laptop. I wanted to get the documentation and files organised
-instead of having everything scattered around in different folders.
+Today I pitched the bot to my dad, who's a mechanical engineer, to get his  opinion on the design. I wanted him to look at it and suggest ways I could reduce the cost of fabricating the metal components. After discussing it with him, I went back and modified quite a few parts of the chassis. One of the main things I worked on was simplifying the design so that more of the components could be laser cut instead of requiring CNC machining. This was important because I didn't want the fabrication costs to get unnecessarily high just because I'd made the design more complicated than it needed to be. I also finalised the BOM (Bill of Materials) and started setting up the project repository on my laptop. I wanted to get the documentation and files organised instead of having everything scattered around in different folders.
 <img width="1853" height="797" alt="image" src="https://github.com/user-attachments/assets/8ecf4a52-48cd-4dae-b24e-6928e18418bd" />
-**Total time spent: 4 hours 30 minutes**
+Total time spent: 4 hours 30 minutes
 
 # `29th October — Uploading Everything!`
 
-And finally I'm getting everything ready to upload to the repository and pitch
-the project on Slack. It's been quite a journey getting from the initial idea to
-an actual CAD model with the design and components planned out. I know there's
-still a lot left to do, especially once fabrication starts, but I'm really
-hoping this goes through. I've put quite a bit of work into getting the design
-to this stage, and I genuinely want to see this thing come to life. Now I'm just
+And finally I'm getting everything ready to upload to the repository and pitch the project on Slack. It's been quite a journey getting from the initial idea to
+an actual CAD model with the design and components planned out. I know there's still a lot left to do, especially once fabrication starts, but I'm really
+hoping this goes through. I've put quite a bit of work into getting the design to this stage, and I genuinely want to see this thing come to life. Now I'm just
 hoping the pitch gets accepted so I can move forward with the build.
 <img width="1172" height="772" alt="Screenshot 2026-11-10 154430" src="https://github.com/user-attachments/assets/584b698c-df5a-446c-9445-5001c9367a5c" />
-**Total time spent: 3 hours**
+Total time spent: 3 hours
 
 # 14th November - updates on the stuff I have already gotten done 
 
