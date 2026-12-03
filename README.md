@@ -26,5 +26,5 @@ It basically is a two wheel driven combat bot, with a HR steel front single drum
 
 ALL THE LASER CUT PARTS DELIVERED
 <img width="1600" height="1068" alt="WhatsApp Image 2026-11-10 at 12 16 42 PM" src="https://github.com/user-attachments/assets/44ca50de-18bd-4b31-aa24-65088879bb61" />
-
+CAD : CAD/hado_titan_v2_assembly.step
 
