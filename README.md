@@ -28,3 +28,5 @@ ALL THE LASER CUT PARTS DELIVERED
 <img width="1600" height="1068" alt="WhatsApp Image 2026-11-10 at 12 16 42 PM" src="https://github.com/user-attachments/assets/44ca50de-18bd-4b31-aa24-65088879bb61" />
 CAD : CAD/SLDWRKS/hado_titan_v2_assembly.SLDASM
 
+<img width="2960" height="1230" alt="Wiring_Diagram" src="https://github.com/user-attachments/assets/65fc4b6a-cad5-48b9-ad98-c33d27ce74b3" />
+
