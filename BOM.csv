@@ -8,7 +8,7 @@ Bought mechanical,"Timing belt HTD 280-5M-15, closed loop (one spare)",2,450.00,
 Bought mechanical,"Wheels: EasyMech 100 mm Modified HD disc wheel, gray, 2-pack (ream Ø11 to Ø12)",1,"1,045.00","1,045.00",11.26,https://robu.in/product/modified-heavy-dutyhd-disc-wheel-100mm-dia-2pc-grey-color/
 Electronics,Capacitor Rubycon 1000 µF 35V 105°C Low-ESR (main power bus),1,49.00,49.00,0.53,https://www.botlabdynamics.store/products/rubycon-1000uf-35v-105c-capacitor
 Electronics,"Mini UBEC 5 V 3 A (2-6S), Robocraze [Price: local electronics vendor quote]",1,390.00,390.00,4.20,https://www.amazon.in/Robocraze-Switch-Mode-Regulator-Multi-Rotor-Indicator/dp/B0DP54JVJY/ref=sr_1_1?sr=8-1
-Electronics,Drive ESC 40Ax2 Dual Way Bidirectional Brushed 2-6S,1,"1,474.38","1,474.38",15.89,https://evelta.com/20ax2-30ax2-40ax2-dual-way-bidirectional-brushed-2-6s-5v-3a-electric-speed-controller-for-rc-tank-speed-differential-boat/
+Electronics,Drive ESC 50Ax2 Two-Way Bidirectional Brushed 3-6S 5V 3A,1,"1,991.83","1,991.83",21.46,https://evelta.com/50ax2-two-way-bidirectional-brushed-3-6s-5v-3a-electric-speed-controller-for-rc-tank-speed-differential-boat/
 Electronics,Weapon ESC Aocoda-RC 80A 48K AM32 3-8S Single ESC,1,"2,499.00","2,499.00",26.93,https://fireflyfpv.com/products/aocoda-rc-80a-48k-am32-3-8s-single-esc
 Electronics,"Drive gearmotor Pro-Range PG36M555-19.2K (24 V, 468 rpm) [Price: local electronics vendor quote]",2,"1,895.00","3,790.00",40.84,https://robu.in/product/orange-planetary-gear-dc-motor-24v-468-rpm-72-6-n-cm-pg36m555-19-2k/
 Electronics,Battery GNB 3300mAh 6S1P 22.2V 100C LiPo (XT60) [Updated price],1,"5,800.00","5,800.00",62.50,https://www.uavmarketplace.in/products/gnb-3300mah-6s1p-22-2v-100c-lipo-battery/895789000000358453
@@ -61,14 +61,14 @@ Wiring,"Amass 5.5 mm bullet connector pair (male + female), 1 per phase + 1 spar
 Wiring,"Servo extension leads 30 cm, 4 pcs [Price: local electronics vendor quote]",4,75.00,300.00,3.23,https://www.amazon.in/30CM-Servo-Extension-Cable-Pack/dp/B0FBLG72DJ/ref=sr_1_1?sr=8-1
 Wiring,"Heat shrink kit BELLOX 560 pcs, 2:1, up to 12.7 mm",1,310.61,310.61,3.35,https://www.amazon.in/BELLOX-560Pieces-Heat-Shrink-Tubing/dp/B0DZXD1YLK/ref=sr_1_2_sspa?sr=8-2-spons&aref=3ZYyKHS6cW&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
 Wiring,"XT60 male pigtail, 12 AWG 25 cm (SafeConnect, mates battery) [Price: local electronics vendor quote]",3,125.00,375.00,4.04,https://zerodrag.in/products/zerodrag-xt-60-12awg-10cm-pigtail-cable-connector-male
-TOTAL (robot only),,,,"54,378.30",585.97,
+TOTAL (robot only),,,,"54,895.75",591.55,
 Support (not on the robot),WD-40® 32g (SKU: WD4032),1,76.46,76.46,0.82,https://onlyscrews.in/products/wd-40%C2%AE-32g
 Support (not on the robot),2.5mm HSS Parallel Shank Drill Bit (SKU: HSSPSDB2.5),2,46.73,93.46,1.01,https://onlyscrews.in/products/2-5-mm-hss-parallel-shank-drill-bit
 Support (not on the robot),4-20mm HSS Step Drill Bit (SKU: SDBHSS420),1,212.40,212.40,2.29,https://onlyscrews.in/products/4-20mm-hss-titanium-step-drill-bit-high-speed-steel-cone-drill-for-metal-wood-plastic
 Support (not on the robot),Allen Key mm set (M1.5 to M10) Chrome Vanadium Steel (SKU: ALKSETMMCRV),1,223.02,223.02,2.40,https://onlyscrews.in/products/allen-key-mm-set-m1-5-to-m10-chrome-vanadium-steel
 Support (not on the robot),"60W Digital Soldering Iron Station (VMTRONIX, with solder wire)",1,"1,779.00","1,779.00",19.17,https://www.amazon.in/gp/product/B0GYPX4WF7/ref=ox_sc_act_title_1?smid=AVH6T7PGIZ37F&th=1
 Support (not on the robot),Charger HOTA T6 DC 300W / PD 90W 1-6S Smart LiPo Charger (incl. ₹199 shipping),1,"3,648.00","3,648.00",39.31,https://aeroflow.in/
-TOTAL (incl. charger),,,,"60,410.64",650.98,
+TOTAL (incl. charger),,,,"60,928.09",656.55,
 ,,,,,,
 ,,,,,,
 ,92.8,,,,,
