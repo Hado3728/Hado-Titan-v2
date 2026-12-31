@@ -1,76 +1,74 @@
 ﻿CATEGORY,COMPONENT,QUANTITY,UNIT PRICE,TOTAL PRICE Rs,PRICE in USD,SOURCING
-Fasteners,"M4 plain washer, GI-plated MS, 4.1x8x0.8 mm (SKU: PWM4MS)",2,0.34,0.68,0.01,https://onlyscrews.in/products/m4-plain-washer-mild-steel-with-galvanised-iron-gi-plating-id-4-1mm-od-8mm-t-0-8mm
-Fasteners,"M4 hex nut, mild steel black (SKU: HNM4MS)",1,0.81,0.81,0.01,https://onlyscrews.in/products/m4-hex-nut-mild-steel-dia-4mm
-Metal (laser/bend),"Axle washers x2, 2 mm 5052 — 4 g finished",1,2.00,2.00,0.02,Local Hardware Shop
-Fasteners,"M6 plain washer, GI-plated MS (axle ends, need 2) — bought 5 (SKU: PWM6MS)",5,0.53,2.66,0.03,https://onlyscrews.in/products/m6-plain-washer-mild-steel-with-galvanised-iron-gi-plating-id-6-2mm-od-12-5mm-t-1-5mm
-Metal (laser/bend),"Bearing retainer rings x2, 2 mm 5052 — 12 g finished",1,6.00,6.00,0.06,Local Hardware Shop
-Metal (laser/bend),"Splice plates x2, 2 mm 5052 — 14 g finished",1,7.00,7.00,0.08,Local Hardware Shop
-Fasteners,"M4x8 button head, 10.9 black (lid into rivnuts) — bought 5 (SKU: BH10.9M408)",5,2.12,10.62,0.11,https://onlyscrews.in/products/m4-x-8mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-4mm-length-8mm
-Fasteners,"M4x10 socket head, 12.9 black (weapon motor) — need 4, bought 7 (SKU: HTSHM0410)",7,2.34,16.35,0.18,https://onlyscrews.in/products/m4-x-10mm-hex-allen-socket-head-high-tensile12-9-black-oxide-screw-dia-4mm-length-10mm
-Fasteners,"M3x25 hex Allen countersunk, 10.9 black (motor pulley stack) — need 4, bought 5 (SKU: HCSK10.9M325)",5,3.40,16.99,0.18,https://onlyscrews.in/products/m3-x-25mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-3mm-length-25mm
-Fasteners,"M4x12 countersunk Allen, 10.9 black (drum end caps) — need 8, bought 10 (SKU: HCSK10.9M412)",10,1.70,16.99,0.18,https://onlyscrews.in/products/m4-x-12mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-4mm-length-12mm
-Fasteners,"M5 nylock nut, zinc-plated MS DIN982 (wheel drive plates) — need 12, bought 16 (SKU: NNM5MS)",16,1.27,20.39,0.22,https://onlyscrews.in/products/m5-nyloc-nuts-mild-steel-with-zinc-plating-dia-5mm
-Metal (laser/bend),"Drive gears 27T x2, m1.5 involute, 8 mm 5052 — 44 g finished",1,21.00,21.00,0.23,Local Hardware Shop
-Metal (laser/bend),"Weapon motor mount, 6 mm 5052 — 46 g finished",1,22.00,22.00,0.24,Local Hardware Shop
-Fasteners,"M6x12 socket head, 12.9 black (wall to upright x4 + axle ends x2) — need 6, bought 10 (SKU: HTSHM0612)",10,2.34,23.36,0.25,https://onlyscrews.in/products/m6-x-12mm-hex-allen-socket-head-high-tensile12-9-black-oxide-screw-dia-6mm-length-12mm
-Fasteners,"M3x6 hex Allen countersunk, 10.9 black (bearing retainers) — need 8, bought 15 (SKU: HCSK10.9M306)",15,1.70,25.49,0.27,https://onlyscrews.in/products/m3-x-6mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-3mm-length-6mm
-Metal (laser/bend),"Wheel drive plates x2, 4 mm 5052 (new with EasyMech wheels) — 53 g finished",1,26.00,26.00,0.28,Local Hardware Shop
-Fasteners,"M5x12 button head, 10.9 black (forks) — need 6, bought 10 (SKU: BH10.9M512)",10,2.76,27.61,0.30,https://onlyscrews.in/products/m5-x-12mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-5mm-length-12mm
-Metal (laser/bend),"Pinions 18T x2, made from 4 pcs of 4 mm HR steel bolted in pairs — 64 g finished",1,31.00,31.00,0.33,Local Hardware Shop
-Fasteners,"M3 nylock nut, zinc-plated MS DIN985 (cradles, splices, pulley) — need 28, bought 30 (SKU: NNM3MS)",30,1.04,31.22,0.34,https://onlyscrews.in/products/m3-nyloc-nuts-mild-steel-with-zinc-coating-dia-3mm
-Metal (laser/bend),"Motor pulley 30T HTD 5M: 5 toothed (3 mm) + 2 flanges (1.5 mm) + hub (3 mm), 5052 — 83 g finished",1,40.00,40.00,0.43,Local Hardware Shop
-Metal (laser/bend),"Wheel-bearing doublers x2, 8 mm 5052 — 92 g finished",1,45.00,45.00,0.48,Local Hardware Shop
-Fasteners,"M4x10 button head, 10.9 black (wheel-bearing doublers) — need 8, bought 20 (SKU: BH10.9M410)",20,2.34,46.73,0.50,https://onlyscrews.in/products/m4-x-10mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-4mm-length-10mm
-Electronics,Capacitor Rubycon 1000 µF 35V 105°C Low-ESR (main power bus),1,49.00,49.00,0.53,https://www.botlabdynamics.store/products/rubycon-1000uf-35v-105c-capacitor
+3D printing,"TPU 95A parts: 11 parts, ~170 g (4 cradles, 3 motor saddles + 3 liners, link housing)",1,"2,251.00","2,251.00",24.26,https://robu.in/
 Bought mechanical,"Bearing 6001-2RS 12x28x8, rubber sealed (wheel, outer) — bought 2 (SKU: BB60012RS)",2,25.49,50.98,0.55,https://onlyscrews.in/products/6001-2rs-rubber-sealed-ball-bearing-12x28x8
-Fasteners,"M5x20 socket head, 12.9 black (upright ties x6 + wheel drive plates x12) — need 18, bought 20 (SKU: HTSHM0520)",20,2.97,59.47,0.64,https://onlyscrews.in/products/m5-x-20mm-hex-allen-socket-head-high-tensile12-9-black-anodized-screw
-Metal (laser/bend),"Drive bulkheads x2, 8 mm 5052 — 154 g finished",1,75.00,75.00,0.81,Local Hardware Shop
-Metal (laser/bend),"Rear wall, 3 mm 5052-H32, laser cut + rolled R50 + bent (3 mm bend deduction) — 180 g finished",1,88.00,88.00,0.95,Local Hardware Shop
-Fasteners,"M3x10 button head, 10.9 black (cradles x16, splices x8) — need 24, bought 30 (SKU: BH10.9M310)",30,2.97,89.21,0.96,https://onlyscrews.in/products/m3-x-10mm-hex-allen-button-head-hight-tensile10-9-black-oxide-screw-dia-3mm-length-10mm
-Wiring,16 AWG silicone wire 1 m red + 1 m black [Price: local electronics vendor quote],2,45.00,90.00,0.97,https://roboman.in/product/high-quality-ultra-flexible-16awg-silicone-wire-1m-red-1m-black-copy/
-Metal (laser/bend),"Forks x2, 4 mm HR mild steel, laser cut — 187 g finished",1,91.00,91.00,0.98,Local Hardware Shop
-Fasteners,"M3x10 socket head, 12.9 black (plate edges x36, gearmotor x8) — need 44, bought 50 (SKU: HTSHM0310)",50,2.34,116.82,1.26,https://onlyscrews.in/products/m3-x-10mm-hex-allen-socket-head-high-tensile12-9-black-anodized-screw
-Fasteners,"M4 rivet/insert nut, SS304 (lid flanges) — need 11, bought 14 (SKU: RNM4)",14,8.50,118.93,1.28,https://onlyscrews.in/products/m4-rivet-insert-nut-ss304-dia-4mm
 Bought mechanical,EVA foam sheet 2 mm (cradle lining),1,150.00,150.00,1.62,https://www.amazon.in/Black-Sheets-Thick-Projects-Flexible/dp/B0H4D6P874/ref=sr_1_7?sr=8-7
-Wiring,Amass XT90S anti-spark male/female pair (removable link),1,180.00,180.00,1.94,https://robu.in/product/xt90-s-anti-spark-connector-with-housing-female/
-Wiring,14 AWG silicone wire 1 m red + 1 m black (₹90/m per colour) [Price: local electronics vendor quote],2,90.00,180.00,1.94,https://roboman.in/product/high-quality-ultra-flexible-14awg-silicone-wire-1m-red-1m-black/
-Wiring,12 AWG silicone wire 1 m red + 1 m black (₹90/m per colour) [Price: local electronics vendor quote],2,90.00,180.00,1.94,https://roboman.in/product/high-quality-ultra-flexible-12awg-silicone-wire-1m-red-1m-black/
-Metal (laser/bend),"Lid, 2.5 mm 5052, laser cut — 401 g finished",1,195.00,195.00,2.10,Local Hardware Shop
-Fasteners,"Internal circlip DIN 472, 40 mm (left drum bearing) — need 1 (+ spares)",1,250.00,250.00,2.69,https://www.amazon.in/Internal-Circlip-Snap-ring-Size/dp/B0DJVN4KDN
-Wiring,"Amass 5.5 mm bullet connector pair (male + female), 1 per phase + 1 spare [Price: local electronics vendor quote]",4,72.00,288.00,3.10,https://robu.in/product/amass-polymax-55mm-gold-plated-bullet-battery-connector-pair-gc5510-f-and-gc5510-m/
-Metal (laser/bend),"Weapon uprights x4, 10 mm 5052, laser cut — 602 g finished",1,293.00,293.00,3.16,Local Hardware Shop
-Wiring,"Servo extension leads 30 cm, 4 pcs [Price: local electronics vendor quote]",4,75.00,300.00,3.23,https://www.amazon.in/30CM-Servo-Extension-Cable-Pack/dp/B0FBLG72DJ/ref=sr_1_1?sr=8-1
-Wiring,"Heat shrink kit BELLOX 560 pcs, 2:1, up to 12.7 mm",1,310.61,310.61,3.35,https://www.amazon.in/BELLOX-560Pieces-Heat-Shrink-Tubing/dp/B0DZXD1YLK/ref=sr_1_2_sspa?sr=8-2-spons&aref=3ZYyKHS6cW&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
-Metal (laser/bend),"Tub U-channel, 3 mm 5052-H32, laser cut + bent (3 mm bend deduction) — 709 g finished",1,346.00,346.00,3.73,Local Hardware Shop
-Bought mechanical,"Loctite 243 threadlocker, 50 ml",1,350.00,350.00,3.77,https://www.amazon.in/Medium-strength-Threadlocker-Thixotropic-temperature-performance/dp/B014MMG3AM/ref=sr_1_1_sspa?nsdOptOutParam=true&sr=8-1-spons&aref=n2qFF6FhiS&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
-Wiring,"XT60 male pigtail, 12 AWG 25 cm (SafeConnect, mates battery)",3,128.00,384.00,4.14,https://zerodrag.in/products/zerodrag-xt-60-12awg-10cm-pigtail-cable-connector-male
-Electronics,"Mini UBEC 5 V 3 A (2-6S), Robocraze [Price: local electronics vendor quote]",1,390.00,390.00,4.20,https://www.amazon.in/Robocraze-Switch-Mode-Regulator-Multi-Rotor-Indicator/dp/B0DP54JVJY/ref=sr_1_1?sr=8-1
-Machining,"Right drum end cap, 6061 (to drawing)",1,400.00,400.00,4.31,local lathe
 Bought mechanical,"Bearing 6901-2RS 12x24x6, XERFU (wheel, inner), pack of 10",1,480.00,480.00,5.17,https://www.amazon.in/XERFU-6901-2RS-Pieces-Rubber-Bearing/dp/B0HDRFDQR1/ref=sr_1_5?sr=8-5
-Fasteners,"M12x20 socket head cap screw, black (drum shaft ends) — need 2 (+ spares), 1 x pack of 10",1,598.00,598.00,6.44,https://www.amazon.in/B-K-Jagan-Co-Socket-Screw-ALLEN/dp/B0BYCTD8YP/ref=sr_1_4?sr=8-4
-Machining,"Lathe parts material: drum shaft Ø17 (bore 10.2, M12 both ends), 2 wheel axles Ø12, spacers — EN24/6061 bar",1,600.00,600.00,6.47,https://www.amazon.in/s?k=EN24+round+bar
 Bought mechanical,"Bearing 6203-2RS 17x40x12, NBC (drum)",2,340.00,680.00,7.33,https://www.amazon.in/NBC-6203-2RS-Bearing-17X40X12-Machinery/dp/B0HJ87GK1L/ref=sr_1_9?sr=8-9
-Machining,Drum heat treatment: harden + temper EN24 to 45-48 HRC,1,800.00,800.00,8.62,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
 Bought mechanical,"Timing belt HTD 280-5M-15, closed loop (one spare)",2,450.00,900.00,9.70,https://dir.indiamart.com/search.mp?ss=timing+belt&prdsrc=1&v=4&mcategoryid=&catid=&crs=city-landing&trc=xim&cq=Bengaluru&tags=res:RC2|ktp:N0|stype:attr=1|mtp:G|wc:2|lcf:3|cq:bengaluru|qr_nm:gl-gd|cs:20550|com-cf:nl|ptrs:na|intr:1|mcatc:1|mc:159|cat:127|qry_typ:P|lang:en|tyr:1|qrd:261112|mrd:260924|prdt:261112|msf:hs|pfen:1|gli:U0G0I0|gc:Bengaluru|ic:Bengaluru|scw:1|emt:10
 Bought mechanical,"Wheels: EasyMech 100 mm Modified HD disc wheel, gray, 2-pack (ream Ø11 to Ø12)",1,"1,045.00","1,045.00",11.26,https://robu.in/product/modified-heavy-dutyhd-disc-wheel-100mm-dia-2pc-grey-color/
-Machining,"Left drum end cap + 20T HTD 5M pulley, 6061 (to drawing)",1,"1,200.00","1,200.00",12.93,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
-Machining,"Lathe work for the shaft, axles and spacers (manual lathe)",1,"1,400.00","1,400.00",15.09,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
+Electronics,Capacitor Rubycon 1000 µF 35V 105°C Low-ESR (main power bus),1,49.00,49.00,0.53,https://www.botlabdynamics.store/products/rubycon-1000uf-35v-105c-capacitor
+Electronics,"Mini UBEC 5 V 3 A (2-6S), Robocraze [Price: local electronics vendor quote]",1,390.00,390.00,4.20,https://www.amazon.in/Robocraze-Switch-Mode-Regulator-Multi-Rotor-Indicator/dp/B0DP54JVJY/ref=sr_1_1?sr=8-1
 Electronics,Drive ESC 40Ax2 Dual Way Bidirectional Brushed 2-6S,1,"1,474.38","1,474.38",15.89,https://evelta.com/20ax2-30ax2-40ax2-dual-way-bidirectional-brushed-2-6s-5v-3a-electric-speed-controller-for-rc-tank-speed-differential-boat/
-3D printing,"TPU 95A parts: 11 parts, ~170 g (4 cradles, 3 motor saddles + 3 liners, link housing)",1,"2,251.00","2,251.00",24.26,https://robu.in/
 Electronics,Weapon ESC Aocoda-RC 80A 48K AM32 3-8S Single ESC,1,"2,499.00","2,499.00",26.93,https://fireflyfpv.com/products/aocoda-rc-80a-48k-am32-3-8s-single-esc
 Electronics,"Drive gearmotor Pro-Range PG36M555-19.2K (24 V, 468 rpm) [Price: local electronics vendor quote]",2,"1,895.00","3,790.00",40.84,https://robu.in/product/orange-planetary-gear-dc-motor-24v-468-rpm-72-6-n-cm-pg36m555-19-2k/
 Electronics,Battery GNB 3300mAh 6S1P 22.2V 100C LiPo (XT60) [Updated price],1,"5,800.00","5,800.00",62.50,https://www.uavmarketplace.in/products/gnb-3300mah-6s1p-22-2v-100c-lipo-battery/895789000000358453
 Electronics,Radio FlySky FS-i6X + FS-iA10B receiver [Price: local electronics vendor quote],1,"6,000.00","6,000.00",64.66,https://robu.in/product/flysky-fs-i6x-2-4ghz-10ch-afhds-2a-rc-transmitter-with-fs-ia10b-2-4ghz-10ch-receiver/
 Electronics,Weapon motor Flipsky 5065 270KV (8 mm keyed shaft),1,"7,100.00","7,100.00",76.51,https://www.technobotix.in/products/flipsky-5065-270kv-1550w-bldc-electric-skateboard-motor/1781252000000062912
+Fasteners,"M4 plain washer, GI-plated MS, 4.1x8x0.8 mm (SKU: PWM4MS)",2,0.34,0.68,0.01,https://onlyscrews.in/products/m4-plain-washer-mild-steel-with-galvanised-iron-gi-plating-id-4-1mm-od-8mm-t-0-8mm
+Fasteners,"M4 hex nut, mild steel black (SKU: HNM4MS)",1,0.81,0.81,0.01,https://onlyscrews.in/products/m4-hex-nut-mild-steel-dia-4mm
+Fasteners,"M6 plain washer, GI-plated MS (axle ends, need 2) — bought 5 (SKU: PWM6MS)",5,0.53,2.66,0.03,https://onlyscrews.in/products/m6-plain-washer-mild-steel-with-galvanised-iron-gi-plating-id-6-2mm-od-12-5mm-t-1-5mm
+Fasteners,"M4x8 button head, 10.9 black (lid into rivnuts) — bought 5 (SKU: BH10.9M408)",5,2.12,10.62,0.11,https://onlyscrews.in/products/m4-x-8mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-4mm-length-8mm
+Fasteners,"M4x10 socket head, 12.9 black (weapon motor) — need 4, bought 7 (SKU: HTSHM0410)",7,2.34,16.35,0.18,https://onlyscrews.in/products/m4-x-10mm-hex-allen-socket-head-high-tensile12-9-black-oxide-screw-dia-4mm-length-10mm
+Fasteners,"M3x25 hex Allen countersunk, 10.9 black (motor pulley stack) — need 4, bought 5 (SKU: HCSK10.9M325)",5,3.40,16.99,0.18,https://onlyscrews.in/products/m3-x-25mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-3mm-length-25mm
+Fasteners,"M4x12 countersunk Allen, 10.9 black (drum end caps) — need 8, bought 10 (SKU: HCSK10.9M412)",10,1.70,16.99,0.18,https://onlyscrews.in/products/m4-x-12mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-4mm-length-12mm
+Fasteners,"M5 nylock nut, zinc-plated MS DIN982 (wheel drive plates) — need 12, bought 16 (SKU: NNM5MS)",16,1.27,20.39,0.22,https://onlyscrews.in/products/m5-nyloc-nuts-mild-steel-with-zinc-plating-dia-5mm
+Fasteners,"M6x12 socket head, 12.9 black (wall to upright x4 + axle ends x2) — need 6, bought 10 (SKU: HTSHM0612)",10,2.34,23.36,0.25,https://onlyscrews.in/products/m6-x-12mm-hex-allen-socket-head-high-tensile12-9-black-oxide-screw-dia-6mm-length-12mm
+Fasteners,"M3x6 hex Allen countersunk, 10.9 black (bearing retainers) — need 8, bought 15 (SKU: HCSK10.9M306)",15,1.70,25.49,0.27,https://onlyscrews.in/products/m3-x-6mm-hex-allen-csk-high-tensile10-9-black-oxide-screw-dia-3mm-length-6mm
+Fasteners,"M5x12 button head, 10.9 black (forks) — need 6, bought 10 (SKU: BH10.9M512)",10,2.76,27.61,0.30,https://onlyscrews.in/products/m5-x-12mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-5mm-length-12mm
+Fasteners,"M3 nylock nut, zinc-plated MS DIN985 (cradles, splices, pulley) — need 28, bought 30 (SKU: NNM3MS)",30,1.04,31.22,0.34,https://onlyscrews.in/products/m3-nyloc-nuts-mild-steel-with-zinc-coating-dia-3mm
+Fasteners,"M4x10 button head, 10.9 black (wheel-bearing doublers) — need 8, bought 20 (SKU: BH10.9M410)",20,2.34,46.73,0.50,https://onlyscrews.in/products/m4-x-10mm-hex-allen-button-head-high-tensile10-9-black-oxide-screw-dia-4mm-length-10mm
+Fasteners,"M5x20 socket head, 12.9 black (upright ties x6 + wheel drive plates x12) — need 18, bought 20 (SKU: HTSHM0520)",20,2.97,59.47,0.64,https://onlyscrews.in/products/m5-x-20mm-hex-allen-socket-head-high-tensile12-9-black-anodized-screw
+Fasteners,"M3x10 button head, 10.9 black (cradles x16, splices x8) — need 24, bought 30 (SKU: BH10.9M310)",30,2.97,89.21,0.96,https://onlyscrews.in/products/m3-x-10mm-hex-allen-button-head-hight-tensile10-9-black-oxide-screw-dia-3mm-length-10mm
+Fasteners,"M3x10 socket head, 12.9 black (plate edges x36, gearmotor x8) — need 44, bought 50 (SKU: HTSHM0310)",50,2.34,116.82,1.26,https://onlyscrews.in/products/m3-x-10mm-hex-allen-socket-head-high-tensile12-9-black-anodized-screw
+Fasteners,"M4 rivet/insert nut, SS304 (lid flanges) — need 11, bought 14 (SKU: RNM4)",14,8.50,118.93,1.28,https://onlyscrews.in/products/m4-rivet-insert-nut-ss304-dia-4mm
+Fasteners,"Internal circlip DIN 472, 40 mm (left drum bearing) — need 1 (+ spares)",1,250.00,250.00,2.69,https://www.amazon.in/Internal-Circlip-Snap-ring-Size/dp/B0DJVN4KDN
+Fasteners,"M12x20 socket head cap screw, black (drum shaft ends) — need 2 (+ spares), 1 x pack of 10",1,598.00,598.00,6.44,https://www.amazon.in/B-K-Jagan-Co-Socket-Screw-ALLEN/dp/B0BYCTD8YP/ref=sr_1_4?sr=8-4
+Machining,"Right drum end cap, 6061 (to drawing)",1,400.00,400.00,4.31,local lathe
+Machining,"Lathe parts material: drum shaft Ø17 (bore 10.2, M12 both ends), 2 wheel axles Ø12, spacers — EN24/6061 bar",1,600.00,600.00,6.47,https://www.amazon.in/s?k=EN24+round+bar
+Machining,"Left drum end cap + 20T HTD 5M pulley, 6061 (to drawing)",1,"1,200.00","1,200.00",12.93,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
+Machining,"Lathe work for the shaft, axles and spacers (manual lathe)",1,"1,400.00","1,400.00",15.09,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
 Machining,"Weapon drum (material + CNC machining): EN24, Ø64 OD, Ø54 bore, 2 wedges, 8 x M4 tapped",1,"13,414.00","13,414.00",144.55,https://dir.indiamart.com/bengaluru/cnc-machining-centre.html
-TOTAL (robot only),,,,"55,496.30",598.02,
+Metal (laser/bend),"Axle washers x2, 2 mm 5052 — 4 g finished",1,2.00,2.00,0.02,Local Hardware Shop
+Metal (laser/bend),"Bearing retainer rings x2, 2 mm 5052 — 12 g finished",1,6.00,6.00,0.06,Local Hardware Shop
+Metal (laser/bend),"Splice plates x2, 2 mm 5052 — 14 g finished",1,7.00,7.00,0.08,Local Hardware Shop
+Metal (laser/bend),"Drive gears 27T x2, m1.5 involute, 8 mm 5052 — 44 g finished",1,21.00,21.00,0.23,Local Hardware Shop
+Metal (laser/bend),"Weapon motor mount, 6 mm 5052 — 46 g finished",1,22.00,22.00,0.24,Local Hardware Shop
+Metal (laser/bend),"Wheel drive plates x2, 4 mm 5052 (new with EasyMech wheels) — 53 g finished",1,26.00,26.00,0.28,Local Hardware Shop
+Metal (laser/bend),"Pinions 18T x2, made from 4 pcs of 4 mm HR steel bolted in pairs — 64 g finished",1,31.00,31.00,0.33,Local Hardware Shop
+Metal (laser/bend),"Motor pulley 30T HTD 5M: 5 toothed (3 mm) + 2 flanges (1.5 mm) + hub (3 mm), 5052 — 83 g finished",1,40.00,40.00,0.43,Local Hardware Shop
+Metal (laser/bend),"Wheel-bearing doublers x2, 8 mm 5052 — 92 g finished",1,45.00,45.00,0.48,Local Hardware Shop
+Metal (laser/bend),"Drive bulkheads x2, 8 mm 5052 — 154 g finished",1,75.00,75.00,0.81,Local Hardware Shop
+Metal (laser/bend),"Rear wall, 3 mm 5052-H32, laser cut + rolled R50 + bent (3 mm bend deduction) — 180 g finished",1,88.00,88.00,0.95,Local Hardware Shop
+Metal (laser/bend),"Forks x2, 4 mm HR mild steel, laser cut — 187 g finished",1,91.00,91.00,0.98,Local Hardware Shop
+Metal (laser/bend),"Lid, 2.5 mm 5052, laser cut — 401 g finished",1,195.00,195.00,2.10,Local Hardware Shop
+Metal (laser/bend),"Weapon uprights x4, 10 mm 5052, laser cut — 602 g finished",1,293.00,293.00,3.16,Local Hardware Shop
+Metal (laser/bend),"Tub U-channel, 3 mm 5052-H32, laser cut + bent (3 mm bend deduction) — 709 g finished",1,346.00,346.00,3.73,Local Hardware Shop
+Wiring,16 AWG silicone wire 1 m red + 1 m black [Price: local electronics vendor quote],2,45.00,90.00,0.97,https://roboman.in/product/high-quality-ultra-flexible-16awg-silicone-wire-1m-red-1m-black-copy/
+Wiring,14 AWG silicone wire 1 m red + 1 m black (₹90/m per colour) [Price: local electronics vendor quote],2,90.00,180.00,1.94,https://roboman.in/product/high-quality-ultra-flexible-14awg-silicone-wire-1m-red-1m-black/
+Wiring,12 AWG silicone wire 1 m red + 1 m black (₹90/m per colour) [Price: local electronics vendor quote],2,90.00,180.00,1.94,https://roboman.in/product/high-quality-ultra-flexible-12awg-silicone-wire-1m-red-1m-black/
+Wiring,Amass XT90S anti-spark female (₹145) + XT90H male (₹76) (removable link) [Price: local electronics vendor quote],1,221.00,221.00,2.38,https://robu.in/product/xt90-s-anti-spark-connector-with-housing-female/
+Wiring,"Amass 5.5 mm bullet connector pair (male + female), 1 per phase + 1 spare [Price: local electronics vendor quote]",4,72.00,288.00,3.10,https://robu.in/product/amass-polymax-55mm-gold-plated-bullet-battery-connector-pair-gc5510-f-and-gc5510-m/
+Wiring,"Servo extension leads 30 cm, 4 pcs [Price: local electronics vendor quote]",4,75.00,300.00,3.23,https://www.amazon.in/30CM-Servo-Extension-Cable-Pack/dp/B0FBLG72DJ/ref=sr_1_1?sr=8-1
+Wiring,"Heat shrink kit BELLOX 560 pcs, 2:1, up to 12.7 mm",1,310.61,310.61,3.35,https://www.amazon.in/BELLOX-560Pieces-Heat-Shrink-Tubing/dp/B0DZXD1YLK/ref=sr_1_2_sspa?sr=8-2-spons&aref=3ZYyKHS6cW&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
+Wiring,"XT60 male pigtail, 12 AWG 25 cm (SafeConnect, mates battery) [Price: local electronics vendor quote]",3,125.00,375.00,4.04,https://zerodrag.in/products/zerodrag-xt-60-12awg-10cm-pigtail-cable-connector-male
+TOTAL (robot only),,,,"54,378.30",585.97,
 Support (not on the robot),WD-40® 32g (SKU: WD4032),1,76.46,76.46,0.82,https://onlyscrews.in/products/wd-40%C2%AE-32g
 Support (not on the robot),2.5mm HSS Parallel Shank Drill Bit (SKU: HSSPSDB2.5),2,46.73,93.46,1.01,https://onlyscrews.in/products/2-5-mm-hss-parallel-shank-drill-bit
 Support (not on the robot),4-20mm HSS Step Drill Bit (SKU: SDBHSS420),1,212.40,212.40,2.29,https://onlyscrews.in/products/4-20mm-hss-titanium-step-drill-bit-high-speed-steel-cone-drill-for-metal-wood-plastic
 Support (not on the robot),Allen Key mm set (M1.5 to M10) Chrome Vanadium Steel (SKU: ALKSETMMCRV),1,223.02,223.02,2.40,https://onlyscrews.in/products/allen-key-mm-set-m1-5-to-m10-chrome-vanadium-steel
 Support (not on the robot),"60W Digital Soldering Iron Station (VMTRONIX, with solder wire)",1,"1,779.00","1,779.00",19.17,https://www.amazon.in/gp/product/B0GYPX4WF7/ref=ox_sc_act_title_1?smid=AVH6T7PGIZ37F&th=1
 Support (not on the robot),Charger HOTA T6 DC 300W / PD 90W 1-6S Smart LiPo Charger (incl. ₹199 shipping),1,"3,648.00","3,648.00",39.31,https://aeroflow.in/
-TOTAL (incl. charger),,,,"61,528.64",663.02,
+TOTAL (incl. charger),,,,"60,410.64",650.98,
 ,,,,,,
 ,,,,,,
 ,92.8,,,,,
